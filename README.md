@@ -77,3 +77,7 @@ matplotlib
 ```
 
 在 Kaggle Kernel 中執行 Notebook 或直接執行 `train.py`，預測結果將儲存至 `/kaggle/working/submission.csv`。
+
+## 成績
+- 此題模型的預測誤差低於 200000 時，才可判定其為一個表現良好的模型。
+![image](https://github.com/xuanxxx2002/London-House-Price-Prediction/blob/main/image/image.png)
